@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karaoke App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Karaoke App</h1>
+  
+  <!-- Audio player for background music -->
+  <audio id="bg-music" src="song.mp3" crossorigin="anonymous"></audio>
+  
+  <!-- Lyrics container -->
+  <div id="lyrics"></div>
+  
+  <!-- Controls -->
+  <button id="start-btn">Start Karaoke & Record</button>
+  <button id="stop-btn" disabled>Stop & Generate Video</button>
+  <a id="download-link" style="display:none;">Download Video</a>
+  
+  <!-- Video preview -->
+  <video id="video-preview" width="320" height="240" autoplay muted></video>
+
+  <!-- Hidden canvas for overlay -->
+  <canvas id="karaoke-canvas" width="640" height="480" style="display:none;"></canvas>
+  
+  <script src="app.js"></script>
+</body>
+</html>

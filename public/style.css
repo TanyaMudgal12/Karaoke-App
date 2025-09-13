@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 1rem;
+  background: #222;
+  color: #eee;
+  text-align: center;
+}
+
+#lyrics {
+  margin: 20px auto;
+  width: 60%;
+  padding: 10px;
+  background: #111;
+  border-radius: 8px;
+  height: 120px;
+  overflow-y: auto;
+}
+
+#lyrics p {
+  font-size: 1.2rem;
+  line-height: 1.4;
+  margin: 5px 0;
+}
+
+.highlight {
+  color: #ff4081;
+  font-weight: bold;
+}
+
+button {
+  margin: 10px;
+  font-size: 1rem;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+#video-preview {
+  margin-top: 15px;
+  border: 2px solid #444;
+  border-radius: 8px;
+}

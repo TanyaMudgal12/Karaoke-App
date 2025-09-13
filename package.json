@@ -1,0 +1,26 @@
+{
+  "name": "karaoke-app",
+  "version": "1.0.0",
+  "description": "Karaoke Application enables users to sing along with music tracks and synchronized lyrics, record their performance using webcam and microphone, and download a merged video featuring their own singing, the original background music, and on-screen lyrics overlay.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TanyaMudgal12/Karaoke-App.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TanyaMudgal12/Karaoke-App/issues"
+  },
+  "homepage": "https://github.com/TanyaMudgal12/Karaoke-App#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
